@@ -33,7 +33,8 @@ fun MainScreen() {
     }) { padding ->
         NavHost(nav, "Home", Modifier.padding(padding)) {
             composable("Home") { HomeScreen() }
-            tabs.drop(1).forEach { (name, _) ->
+            composable("Prayer") { PrayerScreen() }
+            tabs.drop(2).forEach { (name, _) ->
                 composable(name) {
                     Box(Modifier.fillMaxSize(), Alignment.Center) { Text("$name: not built yet") }
                 }

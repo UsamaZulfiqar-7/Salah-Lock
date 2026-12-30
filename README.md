@@ -1,5 +1,5 @@
 # SalahLock
-Phase 1 (Android): splash, onboarding, theme, bottom navigation, dashboard shell.
+Phase 1 + Phase 2 (offline prayer times and reminders).
 Not compiled or tested yet.
 
 ## Run on Windows 11

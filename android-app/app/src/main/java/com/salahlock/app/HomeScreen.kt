@@ -28,16 +28,14 @@ fun HomeScreen() {
         Text(today.format(DateTimeFormatter.ofPattern("EEEE, d MMMM yyyy", Locale.ENGLISH)),
             style = MaterialTheme.typography.titleLarge)
         Text("$hijri (calculated; moon sighting may differ)", color = MaterialTheme.colorScheme.primary)
-        Section("Next prayer", "Set up location in Phase 2 to see the countdown.")
-        Section("Today's prayers", listOf("Fajr", "Sunrise", "Dhuhr", "Asr", "Maghrib", "Isha")
-            .joinToString("\n") { "$it   --:--" })
+        Timetable()
         Section("Progress", "Prayer tracking is not active yet.")
         Section("Restriction", "Inactive. No apps are being restricted.")
     }
 }
 
 @Composable
-private fun Section(title: String, body: String) = Card(Modifier.fillMaxWidth()) {
+fun Section(title: String, body: String) = Card(Modifier.fillMaxWidth()) {
     Column(Modifier.padding(16.dp)) {
         Text(title, style = MaterialTheme.typography.titleMedium)
         Text(body)
